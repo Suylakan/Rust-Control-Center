@@ -1,0 +1,52 @@
+## .NET / WPF Build Outputs
+bin/
+obj/
+out/
+publish/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## Visual Studio / Rider / IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.sln.iml
+*.DotSettings.user
+*.rsuser
+
+## Test Results & Coverage
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+## Logs, Temp & Runtime State
+*.log
+*.tmp
+*.temp
+*.bak
+*.cache
+settings.json
+.env
+.env.*
+
+## OS Files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
